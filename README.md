@@ -1,16 +1,93 @@
-# React + Vite
+📄 AI Resume Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered resume analysis tool built using React, Vite, Tailwind CSS, and Puter.js.
+The app allows users to upload resumes, extract content, analyze key sections, and receive AI-generated suggestions to improve their resume quality.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+AI Resume Analysis
+Automatically evaluates resumes using AI models via Puter.js.
 
-## React Compiler
+Content Extraction
+Extracts text from uploaded PDFs or text input.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Skill Gap Detection
+Identifies missing skills based on job roles or industry standards.
 
-## Expanding the ESLint configuration
+ATS Score Estimation
+Gives a score indicating how well the resume will perform in applicant tracking systems.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Real-time Suggestions
+AI-generated recommendations to improve clarity, structure, skills, and formatting.
+
+Fast & Modern UI
+Built with React + Vite and styled using Tailwind CSS.
+
+🛠️ Tech Stack
+Technology	Purpose
+React	Frontend UI
+Vite	Fast development & builds
+Tailwind CSS	Modern utility-first styling
+Puter.js	AI API integration & model responses
+JavaScript / JSX	App logic & components
+📦 Installation & Setup
+1. Clone the repository
+git clone https://github.com/YOUR_USERNAME/AI_Resume_Analyzer.git
+cd AI_Resume_Analyzer
+
+2. Install dependencies
+npm install
+
+3. Start the development server
+npm run dev
+
+
+App will start at:
+
+http://localhost:5173
+
+🧩 Build for Production
+npm run build
+
+
+The optimized output will be in the dist/ folder.
+
+📂 Project Structure
+AI_Resume_Analyzer/
+│── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.jsx
+│   └── main.jsx
+│── index.html
+│── vite.config.js
+│── tailwind.config.js
+│── package.json
+└── README.md
+
+🤖 How AI Works (Puter.js)
+
+The frontend sends resume text to Puter AI models
+
+AI analyzes structure, grammar, clarity, skills, and content gaps
+
+Returns suggestions, score, and improvements
+
+UI displays results dynamically
+
+🎯 Future Improvements
+
+Generate complete rewritten resumes
+
+Add job-position matching analysis
+
+Export results as PDF
+
+Chat-style AI suggestions
+
+Multi-language support
+
+📜 License
+
+This project is licensed under the MIT License.
