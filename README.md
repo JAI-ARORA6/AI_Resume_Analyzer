@@ -3,6 +3,9 @@
 An AI-powered resume analysis tool built using React, Vite, Tailwind CSS, and Puter.js.
 The app allows users to upload resumes, extract content, analyze key sections, and receive AI-generated suggestions to improve their resume quality.
 
+You can try it here
+https://resume-analyzer-phi-lilac.vercel.app/
+
 🚀 Features
 
 AI Resume Analysis
